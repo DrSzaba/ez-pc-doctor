@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZ PC Doctor - plain-language PC health check for Windows</title>
+<meta name="description" content="EZ PC Doctor checks your Windows PC and explains what it finds in plain words: storage, disk health, memory, temperatures, Windows Update, security, devices and crashes. Safe cleanup, startup apps, PDF reports. $9.99 one time.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --teal:#22C55E; --violet:#2F8CFF; --dark:#0B1230; --bg:#F6F8FB; --card:#fff; --text:#1B2A3A; --muted:#5B6B7C; --orange:#F2811D; --orange-dark:#C56008; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  a { color:#1668B3; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header { background:radial-gradient(900px 500px at 50% 0%, #0f3b4a 0%, #071527 70%); color:#fff; text-align:center; padding:48px 20px 56px; }
+  header img.icon { width:110px; height:110px; filter:drop-shadow(0 0 18px rgba(34,197,94,.55)); }
+  header h1 { font-size:44px; margin:14px 0 4px; letter-spacing:1px; }
+  header .tag { color:var(--teal); font-size:20px; margin:0 0 26px; }
+  header p.sub { max-width:660px; margin:0 auto 30px; font-size:18px; color:#D6E2EE; }
+  .btn { display:inline-block; padding:18px 34px; border-radius:10px; font-size:22px; font-weight:700; text-decoration:none; color:#fff; margin:6px; transition:transform .1s, background .15s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn-dl { background:var(--orange); } .btn-dl:hover { background:var(--orange-dark); }
+  .btn small { display:block; font-size:13px; font-weight:400; opacity:.9; }
+  .free { margin:14px 0 0; font-size:16px; color:#D6E2EE; }
+  .hero { max-width:1100px; margin:34px auto 0; padding:0 20px; }
+  .hero img { width:100%; border-radius:12px; border:1px solid #27355a; box-shadow:0 20px 60px rgba(0,0,0,.5); }
+  .hero p { color:#9FB6CC; font-size:13px; margin:8px 0 0; }
+  section { padding:44px 0; }
+  h2 { color:#1d1f5e; font-size:30px; margin:0 0 18px; text-align:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px,1fr)); gap:20px; }
+  .card { background:var(--card); border:1px solid #DCE4EC; border-radius:14px; padding:24px; }
+  .card .em { font-size:44px; }
+  .card h3 { margin:8px 0 6px; color:#1d1f5e; font-size:22px; }
+  .card p { margin:0; color:var(--muted); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:18px; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; border-radius:10px; border:1px solid #DCE4EC; box-shadow:0 10px 30px rgba(12,59,102,.18); }
+  .shots figcaption { color:var(--muted); font-size:14px; text-align:center; margin-top:6px; }
+  .price { background:#E8F1FA; text-align:center; }
+  .price p { max-width:660px; margin:0 auto 20px; font-size:18px; }
+  .steps { background:var(--card); border:1px solid #DCE4EC; border-radius:14px; padding:24px 30px; max-width:760px; margin:0 auto; }
+  .steps ol { margin:0; padding-left:22px; font-size:17px; }
+  .steps li { margin:10px 0; }
+  .note { background:#FDEEDD; border-left:5px solid var(--orange); padding:14px 18px; border-radius:8px; margin-top:18px; }
+  .faq details { background:var(--card); border:1px solid #DCE4EC; border-radius:10px; padding:12px 18px; margin:10px auto; max-width:760px; }
+  .faq summary { font-weight:700; cursor:pointer; color:#1d1f5e; font-size:17px; }
+  footer { background:#070b20; color:#9FB6CC; text-align:center; padding:26px 20px; font-size:14px; }
+  footer a { color:#D6E2EE; }
+  @media (max-width:600px) { header h1 { font-size:32px; } .btn { font-size:18px; padding:16px 22px; display:block; } }
+</style>
+</head>
+<body>
+<header>
+  <img class="icon" src="img/icon.png" alt="EZ PC Doctor icon">
+  <h1>EZ PC DOCTOR</h1>
+  <p class="tag">Diagnose. Clean. Optimize. Understand your PC.</p>
+  <p class="sub">A health check for your Windows PC that explains what it finds in plain words &mdash; and tells you what
+     to do about it. Real checks only: no scare tactics, no made-up "health scores", no registry cleaning.</p>
+  <a class="btn btn-dl" href="https://azagba4.gumroad.com/l/ezpcdoctor" target="_blank" rel="noopener">🛒&nbsp; Buy on Gumroad &mdash; $9.99
+     <small>Version 1.0.0 &middot; 52 MB &middot; Windows 10 / 11 (64-bit)</small></a>
+  <p class="free">$9.99 one time. No ads, no subscription. One key works on up to 5 of your own computers.</p>
+  <div class="hero">
+    <img src="img/dashboard.jpg" alt="EZ PC Doctor dashboard: live processor, memory, graphics and drive gauges, health summary and PC details">
+    <p>The Dashboard: live gauges every 2 seconds, the last health check and your PC at a glance.</p>
+  </div>
+</header>
+
+<section class="wrap">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><div class="em">🩺</div><h3>Health check</h3>
+      <p>26 real checks: free space, disk health, memory, processor load and temperature, Windows Update, pending
+      restarts, antivirus, firewall, Secure Boot, problem devices, crashes, disk errors, battery wear and startup load.
+      Each says Passed, Warning, Critical or Not tested &mdash; with what to do.</p></div>
+    <div class="card"><div class="em">🧹</div><h3>Safe cleanup</h3>
+      <p>Scan first, see the sizes, then choose: temporary files, crash reports, thumbnail and browser caches, the
+      Recycle Bin. Never your documents, passwords, history or the registry. Files in use are skipped.</p></div>
+    <div class="card"><div class="em">🚀</div><h3>Startup apps</h3>
+      <p>See what starts with Windows and switch items off or back on &mdash; using the same switch as Task Manager,
+      so nothing is deleted.</p></div>
+    <div class="card"><div class="em">📊</div><h3>Live dashboard</h3>
+      <p>Processor, memory, graphics and drive gauges, 3-minute trends, temperatures where your PC reports them.</p></div>
+    <div class="card"><div class="em">📜</div><h3>Event log, explained</h3>
+      <p>Errors and crashes from the last day, week or month, with plain-language meanings for common events.</p></div>
+    <div class="card"><div class="em">🧩</div><h3>Drivers, devices, software</h3>
+      <p>Problem devices, every driver with version and date, installed programs with search and CSV export.</p></div>
+    <div class="card"><div class="em">🛡️</div><h3>Security status</h3>
+      <p>Antivirus, Defender, firewall, UAC, SmartScreen, Secure Boot, TPM and BitLocker &mdash; read-only, with a
+      button to open Windows Security.</p></div>
+    <div class="card"><div class="em">📄</div><h3>Reports</h3>
+      <p>One-click PDF report (hardware, health check, startup, explained events) to keep or send to a technician.</p></div>
+    <div class="card"><div class="em">🤖</div><h3>Optional AI explanation</h3>
+      <p>Have your own AI account? PC Doctor can ask it to explain your health check. You see exactly what is sent
+      first, with your user name and PC name removed. Entirely optional.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>A closer look</h2>
+  <div class="shots">
+    <figure><img src="img/health.jpg" alt="Health check page" loading="lazy"><figcaption>Health Check: real checks, grouped, each with a clear result</figcaption></figure>
+    <figure><img src="img/cleanup.jpg" alt="Safe cleanup page" loading="lazy"><figcaption>Safe Cleanup: scan first, choose what goes, nothing risky</figcaption></figure>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:14px;margin-top:14px">Screenshots from a real PC, running without administrator rights (the computer name was changed).</p>
+</section>
+
+<section class="price">
+  <div class="wrap">
+    <h2>One price, yours to keep</h2>
+    <p>EZ PC Doctor costs $9.99, once. You get a license key on your Gumroad receipt, one key works on up to 5 of your
+       computers, and updates are included.</p>
+    <a class="btn btn-dl" href="https://azagba4.gumroad.com/l/ezpcdoctor" target="_blank" rel="noopener">🛒&nbsp; Buy on Gumroad &mdash; $9.99</a>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>How to install</h2>
+  <div class="steps">
+    <ol>
+      <li>Click <b>Buy on Gumroad</b> above. Your Gumroad receipt has the download link and your license key.</li>
+      <li>Double-click <b>EZ-PC-Doctor-Setup.exe</b>, then Next, Install, Finish. No administrator rights are needed.
+          (Prefer no installer? Use the portable zip: extract it and run <b>EZ PC Doctor.exe</b>.)</li>
+      <li>The first time it opens, paste the license key from your receipt and click <b>Activate</b>.</li>
+      <li>Press <b>Run health check</b>.</li>
+    </ol>
+    <div class="note"><b>Seeing a blue "Windows protected your PC" box?</b> That's Windows being careful with any new
+      program from a small maker. Click <b>More info</b>, then <b>Run anyway</b>.</div>
+  </div>
+</section>
+
+<section class="wrap faq">
+  <h2>Questions</h2>
+  <details><summary>Will it change anything on my PC by itself?</summary><p>No. The health check only reads. Cleanup,
+    turning startup items off, ending a program and uninstalling all ask first, and every change is written to the
+    activity log in Settings.</p></details>
+  <details><summary>Does it clean the registry or "speed up" my PC?</summary><p>No registry cleaning, no fake speed-ups,
+    no invented scores. It tells you what is really going on and what is worth doing.</p></details>
+  <details><summary>Why do some items say "Not tested"?</summary><p>Some information &mdash; processor temperature,
+    BitLocker, some TPM details &mdash; is only available to administrators. Use Settings &rarr; Restart as administrator,
+    or leave them; PC Doctor never guesses.</p></details>
+  <details><summary>Does it need the internet?</summary><p>Only to download it and once to activate your license key.
+    All checks run on your PC.</p></details>
+  <details><summary>Does it work on a Mac or phone?</summary><p>No &mdash; it's for Windows 10 and 11 (64-bit).</p></details>
+  <details><summary>I lost my license key</summary><p>It's on your Gumroad receipt email, and in your Gumroad library at
+    gumroad.com/library.</p></details>
+</section>
+
+<footer>
+  <div class="wrap">
+    EZ PC Doctor 1.0.0 &middot; by Dr. Szaba &middot;
+    <a href="https://github.com/DrSzaba/ez-pc-doctor/releases" target="_blank" rel="noopener">All versions</a> &middot;
+    <a href="https://azagba4.gumroad.com/l/ezpcdoctor" target="_blank" rel="noopener">Buy on Gumroad</a><br>
+    Sensors by LibreHardwareMonitorLib (MPL-2.0). PDF reports by PDFsharp/MigraDoc (MIT). &copy; 2026 Dr. Szaba.
+  </div>
+</footer>
+
+</body>
+</html>
