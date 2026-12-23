@@ -1,4 +1,6 @@
-EZ PC Doctor 1.0.0 - $9.99 on Gumroad: https://azagba4.gumroad.com/l/ezpcdoctor
+EZ PC Doctor 1.1.0 - $9.99 on Gumroad: https://azagba4.gumroad.com/l/ezpcdoctor
+
+New in 1.1.0: EZ Health Monitor (formerly EZ Command Center) is now built into EZ PC Doctor, and the app has a new icon.
 
 A plain-language health check for Windows 10/11 (64-bit).
 
